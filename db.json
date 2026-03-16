@@ -1,0 +1,38 @@
+{
+  "users": [],
+  "courses": [
+    {
+      "id": 1,
+      "title": "HTML Basics",
+      "duration": "4 weeks"
+    },
+    {
+      "id": 2,
+      "title": "CSS Mastery",
+      "duration": "6 weeks"
+    },
+    {
+      "id": 3,
+      "title": "Advanced Javascript",
+      "duration": "12 weeks"
+    },
+    {
+      "title": "Java script",
+      "duration": "5 weeks",
+      "id": 4
+    },
+    {
+      "title": "Python",
+      "duration": "2 weeks",
+      "id": 5
+    },
+    {
+      "name": "Abika",
+      "email": "Abi143@gmail.com",
+      "password": "94421",
+      "role": "student",
+      "id": 6
+    }
+  ],
+  "enrollments": []
+}
